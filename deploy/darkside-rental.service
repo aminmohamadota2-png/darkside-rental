@@ -1,0 +1,18 @@
+[Unit]
+Description=Darkside Rental
+After=network.target
+
+[Service]
+Type=simple
+User=dsrental
+WorkingDirectory=/opt/darkside-rental
+EnvironmentFile=/opt/darkside-rental/.env
+ExecStart=__NODE__ --disable-warning=ExperimentalWarning server.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=full
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

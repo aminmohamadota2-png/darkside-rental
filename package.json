@@ -1,0 +1,12 @@
+{
+  "name": "darkside-rental",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website sewa motor Darkside Rental",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "backup": "node --disable-warning=ExperimentalWarning scripts/backup.js"
+  }
+}
