@@ -16,5 +16,6 @@ module.exports = {
   },
   seedBikes: [
     { name: 'CFMoto 250NK Lite', type: 'Naked', cc: 250, price: 130, image: 'cfmoto-250nk-lite.jpg' },
+    { name: 'QJMotor SRK 250R', type: 'Sport', cc: 250, price: 130, image: 'qjmotor-srk-250r.jpg' },
   ],
 };
