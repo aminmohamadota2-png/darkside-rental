@@ -36,3 +36,5 @@ input[type=file] { padding: 10px; }
 .tab, .admin main > section, #tab-add form, #bike-form { min-width: 0; }
 .admin form > *, .duo > * { min-width: 0; }
 @media (max-width: 600px) { .admin .brand em, .admin #who { display: none; } }
+.btn.sm { white-space: nowrap; }
+@media (max-width: 600px) { .top .brand { font-size: 18px; letter-spacing: .03em; } .top .btn.sm { padding: 7px 12px; } }
