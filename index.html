@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darkside Rental Bike</title>
+  <meta name="description" content="Darkside Rental in Kuala Lumpur. Motorcycle rental by the day. Pick your bike and dates and book on WhatsApp.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="rental.css">
+</head>
+<body class="site">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><img src="logo.png" alt="" width="36" height="36"> DARKSIDE <em>RENTAL</em></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a><a href="#bikes">Bikes</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn primary sm" href="#bikes">Book a bike</a>
+    </div>
+  </header>
+
+  <section class="hero-band" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Kuala Lumpur · Motorcycle rental</p>
+        <h1>Pick a bike.<br>Go ride.</h1>
+        <p class="lede">Motorcycle rental by the day. Choose your bike and dates, see the total, and book through WhatsApp.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#bikes">Book a bike</a>
+          <a class="btn ghost" href="#process">How it works</a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><img src="logo.png" alt="" width="320" height="320"></div>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap">
+      <p class="kicker">About</p>
+      <h2 class="h2">Your ride, on your dates.</h2>
+      <p class="intro">Darkside Rental is a motorcycle rental in Kuala Lumpur. Pick a bike that fits your licence and your trip, for a day or a whole month.</p>
+      <div class="features">
+        <div class="feature"><span class="f-num">01</span><h3>Clear daily price</h3><p>The total is worked out for you before you send anything.</p></div>
+        <div class="feature"><span class="f-num">02</span><h3>Naked or sport</h3><p>Pick the riding style you like. More bikes are added as they come in.</p></div>
+        <div class="feature"><span class="f-num">03</span><h3>Book on WhatsApp</h3><p>Your booking details are written out for you. Just press send.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="bikes">
+    <div class="wrap">
+      <p class="kicker">Bikes</p>
+      <h2 class="h2">Pick a bike to book.</h2>
+
+      <section class="step" id="step-service">
+        <h3 class="step-h"><span class="num">1</span> Choose a bike</h3>
+        <div class="chips" id="chips"></div>
+        <div class="services" id="services-list"></div>
+      </section>
+
+      <p class="book-hint" id="book-hint">Select a bike above to choose your dates.</p>
+
+      <section class="step" id="step-time" hidden>
+        <h3 class="step-h"><span class="num">2</span> Pick your dates</h3>
+        <p class="sub">Pickup date</p><div class="dates" id="dates"></div>
+        <p class="sub">How many days</p><div class="slots" id="days"></div>
+        <p class="sub">Pickup time</p><div class="slots" id="slots"></div>
+        <p class="sub">Where will you ride?</p><div class="slots" id="area" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+      </section>
+
+      <section class="step" id="step-details" hidden>
+        <h3 class="step-h"><span class="num">3</span> Your details</h3>
+        <div class="summary" id="summary"></div>
+        <form id="form" novalidate>
+          <label>Name <input id="f-name" autocomplete="name" maxlength="80" placeholder="Your name"></label>
+          <label>Phone (WhatsApp) <input id="f-phone" type="tel" autocomplete="tel" maxlength="20" placeholder="012-345 6789"></label>
+          <label>Motorcycle licence <select id="f-lic"><option value="B2">B2, up to 250cc</option><option value="B1">B1, up to 500cc</option><option value="B">B, any engine size</option></select></label>
+          <label><span>Notes <span class="opt">(optional)</span></span><textarea id="f-notes" rows="3" maxlength="500" placeholder="Anything we should know?"></textarea></label>
+          <button class="btn primary" type="submit">Review booking</button>
+          <p class="err" id="form-err" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="step done" id="done" hidden>
+        <div class="tick" aria-hidden="true">✓</div>
+        <h3 class="done-h">One last step</h3>
+        <dl class="done-list" id="done-list"></dl>
+        <p class="muted">Send these details on WhatsApp. Your booking is confirmed once we reply.</p>
+        <a class="btn wa" id="done-wa" target="_blank" rel="noopener">Send to WhatsApp</a>
+        <button class="btn ghost" type="button" id="edit">Change details</button>
+      </section>
+    </div>
+  </section>
+
+  <section class="band" id="process">
+    <div class="wrap">
+      <p class="kicker">Process</p>
+      <h2 class="h2">How it works.</h2>
+      <ol class="process">
+        <li><span class="p-num">1</span><h3>Choose your bike</h3><p>Pick a bike, dates and pickup time on this page.</p></li>
+        <li><span class="p-num">2</span><h3>We confirm on WhatsApp</h3><p>We check the bike is free and tell you the deposit.</p></li>
+        <li><span class="p-num">3</span><h3>Pick it up</h3><p>Bring your licence and IC. We check the bike together.</p></li>
+        <li><span class="p-num">4</span><h3>Ride and return</h3><p>Bring it back on your return date, same time.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band alt" id="faq">
+    <div class="wrap narrow">
+      <p class="kicker">FAQ</p>
+      <h2 class="h2">Questions.</h2>
+      <div class="faq">
+        <details><summary>Which licence do I need?</summary><p>B2 covers bikes up to 250cc, B1 up to 500cc, and B covers any engine size. Each bike shows the licence it needs.</p></details>
+        <details><summary>Is there a deposit?</summary><p>The deposit is not included in the total on this page. We'll tell you the amount on WhatsApp before you confirm.</p></details>
+        <details><summary>Can I ride outside Kuala Lumpur?</summary><p>Yes. Choose "Outside KL" when booking and the extra charge is added to your total.</p></details>
+        <details><summary>Who pays for summonses?</summary><p>Any summons during your rental period is paid by the renter.</p></details>
+        <details><summary>How do I change or cancel?</summary><p>WhatsApp us with your name and pickup date and we'll sort it out.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact-band" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2 class="h2">Talk to us.</h2>
+        <div class="hero-cta">
+          <a class="btn wa" id="contact-wa" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn ghost" href="#bikes">Book a bike</a>
+        </div>
+      </div>
+      <dl class="contact-list">
+        <dt>WhatsApp</dt><dd id="contact-phone"></dd>
+        <dt>Location</dt><dd>Kuala Lumpur. We'll send the pickup pin on WhatsApp.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <a class="brand" href="#home"><img src="logo.png" alt="" width="36" height="36"> DARKSIDE <em>RENTAL</em></a>
+      <nav class="foot-nav" aria-label="Footer"><a href="#about">About</a><a href="#bikes">Bikes</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+      <p class="muted small">Kuala Lumpur</p>
+    </div>
+  </footer>
+  <a class="mobile-book btn primary" href="#bikes">Book a bike</a>
+
+  <script src="config.js"></script>
+  <script src="bike-art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

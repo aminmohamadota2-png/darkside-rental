@@ -1,0 +1,21 @@
+/* Tambahan untuk rental sahaja. Tema asas kekal dalam style.css */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.chips .slot { padding: 10px 18px; min-height: 44px; }
+.services { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.svc-photo { position: relative; background: radial-gradient(80% 90% at 50% 60%, rgba(225,6,0,.34), transparent 70%), #0c0c0d; }
+.svc-photo svg { display: block; width: 100%; height: 100%; }
+.svc-tag { position: absolute; top: 12px; left: 12px; background: #050505; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+.service .svc-price { border-bottom: 0; margin-bottom: 4px; }
+.service:disabled { cursor: not-allowed; }
+.service:disabled .svc-photo svg, .service:disabled .svc-photo img { opacity: .35; }
+.service:disabled .svc-cta { color: var(--muted); }
+.service:disabled:hover { transform: none; border-color: var(--line); box-shadow: none; }
+.service:disabled:hover::before { background: var(--line); }
+.service:disabled:hover .svc-cta { border-color: #34343a; }
+.sub { font-size: 15px; font-weight: 700; margin: 22px 0 10px; }
+.sample { color: var(--muted); font-size: 14px; margin: -8px 0 22px; }
+.total span:last-child { font-family: var(--display); font-size: 34px; line-height: 1; color: #fff; }
+.summary .k { width: 84px; }
+.lic { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.svc-cta { margin-top: auto; }
+@media (max-width: 600px) { .brand em { display: inline; } .top .brand { font-size: 20px; gap: 8px; white-space: nowrap; } }
