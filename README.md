@@ -8,7 +8,7 @@ Website sewa motor dengan halaman admin. Hanya perlukan Node.js 22.13 ke atas, t
 
 ## Pasang
 ```bash
-git clone https://github.com/USERNAME/darkside-rental.git /opt/darkside-rental
+git clone https://github.com/aminmohamadota2-png/darkside-rental.git /opt/darkside-rental
 bash /opt/darkside-rental/deploy/install.sh
 ```
 Kemudian halakan Nginx ke `http://127.0.0.1:3120`.
